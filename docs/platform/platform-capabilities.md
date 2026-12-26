@@ -1,16 +1,18 @@
 1CLICK Platform Capabilities
 
-Introduction
+1. Introduction
 
-1CLICK is an integrated digital platform designed to bring together digital tools and business management capabilities within one application environment.
+1CLICK is an integrated digital platform that brings together digital tools and business management capabilities within one application.
 
-It provides individuals, professionals, businesses and organisations with tools to create digital experiences, manage business interactions and support everyday operational activities.
+It provides individuals, professionals, businesses and organisations with solutions for creating digital experiences, managing business interactions and supporting everyday operational activities.
 
-This document describes the platform's major functional capabilities.
+This document describes the platform's major functional capabilities from a product perspective.
 
-QR Code Management
+2. QR Code Management
 
-1CLICK provides QR code tools that allow users to create and manage QR codes for supported digital destinations.
+1CLICK provides QR code creation and management tools for connecting physical materials and interactions with digital destinations.
+
+Users can create QR codes that provide convenient access to online content, business information, digital profiles and other supported destinations.
 
 Key capabilities include:
 
@@ -24,13 +26,13 @@ Access to supported QR code options.
 
 Digital sharing and distribution.
 
-QR codes provide a convenient connection between physical materials and online experiences.
+3. Landing Page Management
 
-Landing Page Management
+The landing page functionality enables users to create, customise, publish and manage digital pages for presenting information and sharing content.
 
-The landing page functionality allows users to create and manage digital pages for presenting information and sharing content.
+These pages provide accessible online destinations for business information, professional profiles, services and other digital resources.
 
-Supported capabilities include:
+Key capabilities include:
 
 Landing page creation.
 
@@ -42,13 +44,13 @@ Publishing and sharing.
 
 Support for different landing page formats.
 
-These pages provide a flexible way to present business information, services and other digital content.
+Management of published pages.
 
-Digital Business Cards
+4. Digital Business Cards
 
 1CLICK supports the creation and management of digital business cards.
 
-This capability provides a digital format for presenting professional and business identity information.
+This capability provides individuals and businesses with a shareable digital format for presenting professional identity, business information and contact details.
 
 Key capabilities include:
 
@@ -62,17 +64,23 @@ Digital sharing.
 
 Access to published card profiles.
 
-Free Online Tools
+QR-enabled access.
+
+5. Free Online Tools
 
 The platform includes browser-accessible tools designed to support selected everyday digital tasks.
 
-These tools provide additional utility within the 1CLICK environment and complement its broader business and digital management capabilities.
+These utilities provide additional functionality within the 1CLICK environment and complement its broader digital and business management capabilities.
 
-Event Management
+Users can access supported tools through the platform without needing to install a separate application for each utility.
+
+6. Event Management
 
 1CLICK includes event management functionality designed to support the organisation and administration of events.
 
-Relevant capabilities include:
+It provides digital capabilities for managing event information, registration, tickets and attendee access.
+
+Key capabilities include:
 
 Event creation and management.
 
@@ -88,11 +96,13 @@ Attendee management.
 
 Digital event programme management.
 
-These capabilities support event administration and provide digital tools for managing attendee access and event participation.
+These capabilities support event administration and provide digital tools for managing attendee participation and access.
 
-Booking Management
+7. Booking Management
 
-The booking functionality supports appointment scheduling and related service management activities.
+The booking functionality supports appointment scheduling and related service management activities for businesses and service providers.
+
+It provides a digital environment for managing availability, customer reservations and appointment administration.
 
 Key capabilities include:
 
@@ -106,42 +116,46 @@ Booking administration.
 
 Customer booking interactions.
 
-This functionality provides a digital environment for managing appointments and service reservations.
-
-Account and Platform Management
+8. Account and Platform Management
 
 Account-related functionality supports access to relevant platform features and user-managed resources.
 
-Platform management capabilities support the administration of relevant application activities and resources.
+Platform management capabilities support the administration of application activities and resources.
 
-Access to functionality is governed by the applicable account permissions and platform requirements.
+Access to functionality is governed by applicable account permissions and platform requirements.
 
-Connected Platform Experience
+These supporting capabilities contribute to the operation of the wider platform.
 
-The platform's functional areas are designed to operate within a connected application environment.
+9. Connected Platform Experience
 
-This allows users to access different digital and business management capabilities without treating each module as an entirely separate product.
+The functional areas of 1CLICK operate within a connected application environment.
 
-The shared environment also provides a foundation for continued feature development and platform expansion.
+Users can access different digital and business management capabilities through one platform, combining features according to their individual or organisational requirements.
 
-Ongoing Development
+Examples include using QR codes to share digital business cards, directing visitors to landing pages and supporting digital event access.
+
+This connected environment provides a foundation for continued feature development and platform expansion.
+
+10. Ongoing Development
 
 1CLICK's capabilities may evolve as new requirements emerge and existing functionality improves.
 
-Future development should consider usability, maintainability, security, compatibility and the needs of platform users.
+Future development considers usability, maintainability, security, compatibility and the needs of platform users.
 
-Documentation Scope
+11. Documentation Scope
 
 This document provides a functional overview of 1CLICK.
 
 It does not disclose production source code, private database structures, credentials, internal API details or confidential operational information.
 
-Project Information
+12. Project Information
 
 Product: 1CLICK
 
 Official Website: https://1click.teprim.com/
 
 Documentation Repository: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
+
+Repository Purpose: Public technical documentation and architecture showcase.
 
 1CLICK — Bringing digital business tools and experiences together.
