@@ -2,82 +2,134 @@
 
 An integrated platform for digital identity, QR-powered experiences, business engagement, event management and online bookings.
 
-1CLICK is a digital platform bringing together practical tools that help individuals, businesses, organisations and service providers establish their digital presence, connect with customers and manage everyday digital interactions.
+1CLICK brings together practical digital tools that help individuals, businesses, organisations and service providers establish their digital presence, connect with customers and manage everyday business interactions.
 
-Rather than relying on multiple disconnected services, 1CLICK brings several digital solutions together within one platform.
+Rather than relying on multiple disconnected services, 1CLICK provides access to several digital solutions within one connected platform.
+
+Official Website: https://1click.teprim.com/
 
 Platform Capabilities
 
 QR Code Solutions
 
-Create and manage QR codes for different applications, allowing businesses and individuals to connect physical materials with digital experiences.
+Create and manage QR codes for different applications, connecting physical materials with digital experiences.
 
 Landing Pages
 
-Build dedicated digital landing pages for presenting business information, services, content and other important links.
+Build digital landing pages for presenting business information, services, content and important links.
 
 Digital Business Cards
 
-Create digital business cards that make professional identity and contact information accessible through shareable digital profiles and QR codes.
+Create shareable digital business cards that make professional identity and contact information accessible through digital profiles and QR codes.
 
 Free Online Tools
 
-Access useful online utilities designed to simplify everyday digital tasks.
+Access useful browser-based utilities designed to simplify selected everyday digital tasks.
 
 Event Management
 
-Support event organisation through digital event experiences, registration, ticketing and attendee access management.
+Support event organisation through digital event experiences, registration, ticketing, attendee management and QR-based check-in.
 
 Booking Management
 
-Provide appointment and service booking experiences with availability management and booking administration.
+Support appointment scheduling and service reservations through booking availability management and administration.
+
+Technical Foundation
+
+1CLICK uses PHP and MySQL as part of its application technology foundation.
+
+The platform is organised around functional areas that support different digital and business management activities within a connected application environment.
+
+Its architecture considers maintainability, data integrity, security, integration requirements and continued platform development.
+
+Architecture and Technical Documentation
+
+This repository contains public technical documentation describing the platform's architecture, functional organisation and engineering considerations.
+
+Platform
+
+Platform Capabilities
+
+Architecture
+
+Platform Overview
+
+System Architecture
+
+Module Architecture
+
+Application Workflows
+
+Data Management
+
+Data Architecture
+
+Security
+
+Security Architecture
+
+Engineering
+
+Technical Decisions
+
+Integrations
+
+Integration Architecture
+
+Infrastructure
+
+Deployment and Infrastructure Architecture
 
 Repository Purpose
 
-This repository serves as the public technical documentation and architecture showcase for the 1CLICK platform.
+This repository serves as the public technical documentation and architecture showcase for 1CLICK.
 
-It is intended to document:
+It provides an overview of:
 
 Platform architecture and system organisation.
 
-Technical design principles.
+Functional modules and their relationships.
 
-Data architecture and information management.
+Application workflows.
 
-Application modules and their relationships.
+Data management principles.
 
-Selected, sanitised implementation examples.
+Security considerations.
 
-Development decisions and engineering considerations.
+External service integration architecture.
 
-Security and maintainability principles.
+Deployment and infrastructure considerations.
 
-Technology
+Selected technical and architectural decisions.
 
-1CLICK is developed using web technologies, with PHP and MySQL forming part of its application stack.
-
-Additional implementation details will be documented as the technical architecture is organised and published.
-
-Architecture and Documentation
-
-Technical documentation, architecture diagrams and selected implementation examples will be organised within this repository as they are prepared and reviewed.
+The documentation is intended to help developers, technical reviewers and other stakeholders understand the platform at an architectural level.
 
 Security and Intellectual Property
 
-This repository is intended for public technical documentation and carefully selected examples.
+This repository is dedicated to public technical documentation. It is not the production source-code repository.
 
-It does not serve as the production source-code repository.
+The following are intentionally excluded:
 
-Production credentials, private configuration, customer information, database records, payment secrets and other confidential operational information are excluded.
+Production application source code.
 
-The 1CLICK platform and its underlying commercial implementation remain separate from this public documentation repository.
+Database credentials and production database records.
 
-Project
+Payment secrets and private integration credentials.
+
+Customer information and uploaded business materials.
+
+Private server configurations and operational files.
+
+Confidential implementation details.
+
+The 1CLICK commercial platform and its production implementation remain separate from this public documentation repository.
+
+Project Information
 
 Product: 1CLICK
 
-Website: https://1click.teprim.com/
+Official Website: https://1click.teprim.com/
 
-GitHub: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
+Documentation Repository: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
 
 1CLICK — Bringing digital business tools and experiences together.
