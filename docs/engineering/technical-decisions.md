@@ -1,68 +1,170 @@
 1CLICK Technical Decisions
 
-Introduction
+1. Introduction
 
-1CLICK is designed as an integrated digital platform that brings together tools and business management capabilities within one application environment.
+This document outlines selected high-level technical decisions that inform the architecture and ongoing development of 1CLICK.
 
-This document outlines selected high-level technical decisions that inform the platform's architecture and ongoing development.
+It explains the reasoning behind important platform design choices and the considerations associated with maintaining and expanding the application.
 
-It focuses on architectural reasoning rather than confidential implementation details.
+The focus is on architectural decisions rather than confidential production implementation details.
 
-Application Technology
+2. Application Technology
 
-1CLICK uses PHP and MySQL as part of its application technology foundation.
+Decision: Use PHP and MySQL as part of the application's technology foundation.
 
-The technology choice supports the development of an integrated web platform with structured application data management and a foundation for expanding existing functionality.
+Rationale:
 
-Integrated Platform Approach
+This technology foundation supports the development of a web-based application with structured data management capabilities.
 
-The platform brings multiple digital capabilities together within a shared application environment.
+It also provides a basis for developing and maintaining the platform's different functional areas within a connected application environment.
 
-This approach provides a connected experience across QR code management, landing pages, digital business cards, events, bookings and other supported tools.
+Considerations:
 
-It also provides a foundation for shared account management and related platform functionality.
+Application maintainability.
 
-Modular Functional Organisation
+Structured information management.
 
-The platform's capabilities are organised into functional areas with distinct responsibilities.
+Compatibility with the platform's web-based environment.
 
-This approach helps maintain clearer boundaries between modules while allowing relevant functionality and information to work together.
+Continued development of existing functionality.
 
-It also supports the continued development and improvement of individual platform capabilities.
+3. Integrated Platform Approach
 
-Centralised Data Management
+Decision: Bring multiple digital tools and business management capabilities together within one platform.
 
-MySQL forms part of the platform's data management foundation.
+Rationale:
 
-A structured data approach supports the organisation of application information and relevant relationships across functional areas.
+An integrated application provides a common environment for accessing QR code management, landing pages, digital business cards, free online tools, event management and booking management.
 
-Data management decisions consider consistency, access requirements, integrity and protection of user information.
+This reduces the need to treat each capability as an entirely separate product experience.
 
-Web-Based Accessibility
+Considerations:
 
-1CLICK is delivered as a web-based platform, allowing users to access supported functionality through a web browser.
+Consistency across platform functionality.
 
-This approach provides a common access environment for the platform's digital tools and business management capabilities.
+Shared application capabilities.
 
-External Service Integration
+Relationships between functional areas.
 
-Selected platform capabilities may rely on external services.
+Overall user experience.
 
-Integration decisions consider the requirements of the relevant functionality, the reliability of external services and the appropriate protection of confidential integration information.
+4. Modular Functional Organisation
 
-Security Considerations
+Decision: Organise the platform around functional modules with defined responsibilities.
 
-Security is considered throughout platform development and operation.
+Rationale:
 
-Architectural decisions take into account account protection, access control, data protection and the responsible handling of application information.
+A modular approach helps separate different areas of application functionality while allowing relevant modules to work together.
 
-Maintainability and Expansion
+It also provides a foundation for improving individual capabilities without treating the entire platform as one undivided feature.
 
-The platform's architecture is intended to support continued development.
+Considerations:
 
-Technical decisions should consider:
+Separation of functional responsibilities.
 
-The impact of changes on existing functionality.
+Module relationships and dependencies.
+
+Maintainability.
+
+Future feature development.
+
+5. Centralised Data Management
+
+Decision: Use MySQL as part of the platform's application data management foundation.
+
+Rationale:
+
+A structured data management approach supports the organisation of information across different platform modules and their related application activities.
+
+Considerations:
+
+Data consistency and integrity.
+
+Relationships between relevant records.
+
+Resource ownership.
+
+Appropriate access control.
+
+Protection of user and business information.
+
+6. Web-Based Accessibility
+
+Decision: Deliver the platform through a web-based application environment.
+
+Rationale:
+
+Browser-based access provides users with a common way to interact with the platform's digital tools and business management capabilities.
+
+Considerations:
+
+Accessibility through supported web browsers.
+
+Consistency across application experiences.
+
+Usability across different devices.
+
+Ongoing application maintenance.
+
+7. External Service Integration
+
+Decision: Support selected platform operations through external service integrations where required.
+
+Rationale:
+
+Some application capabilities may depend on third-party services to provide supporting functionality.
+
+Integration decisions should reflect the needs of the relevant feature and the operational requirements of the external service.
+
+Considerations:
+
+External service reliability.
+
+Integration compatibility.
+
+Dependency management.
+
+Appropriate handling of confidential credentials.
+
+Impact of external service changes.
+
+8. Security and Information Protection
+
+Decision: Treat security and information protection as ongoing considerations throughout platform development.
+
+Rationale:
+
+The platform handles user-related, business and operational information across different functional areas.
+
+Architectural decisions should therefore account for appropriate access, protection and responsible information management.
+
+Considerations:
+
+Account protection.
+
+Access control.
+
+Data protection.
+
+Application request validation.
+
+External service credential management.
+
+Protection of confidential operational information.
+
+9. Maintainability and Platform Expansion
+
+Decision: Consider the long-term impact of technical changes on existing functionality and the wider application.
+
+Rationale:
+
+1CLICK continues to develop across multiple functional areas. Changes to one area may affect related modules, application data or shared capabilities.
+
+Technical decisions should therefore consider the wider platform rather than only the immediate feature being developed.
+
+Considerations:
+
+Impact on existing functionality.
 
 Relationships between platform modules.
 
@@ -72,15 +174,17 @@ Application maintainability.
 
 Future feature requirements.
 
-The protection of existing user resources.
+Protection of existing user resources.
 
-Decision Review
+10. Decision Review
 
 Technical decisions may be reviewed as the platform evolves.
 
 Changes should be considered in relation to existing functionality, operational requirements, security considerations and the long-term direction of the product.
 
-Documentation Scope
+The purpose is to maintain a coherent technical foundation while allowing the platform to develop.
+
+11. Documentation Scope
 
 This document describes selected architectural and technical decisions at a high level.
 
@@ -98,14 +202,16 @@ Private server information.
 
 Sensitive operational procedures.
 
-Detailed implementation documentation remains private.
+Detailed production implementation documentation remains separate from this public repository.
 
-Project Information
+12. Project Information
 
 Product: 1CLICK
 
 Official Website: https://1click.teprim.com/
 
 Documentation Repository: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
+
+Repository Purpose: Public technical documentation and architecture showcase.
 
 1CLICK — Bringing digital business tools and experiences together.
