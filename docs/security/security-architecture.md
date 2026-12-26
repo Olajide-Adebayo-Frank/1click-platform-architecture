@@ -1,18 +1,20 @@
 1CLICK Security Architecture
 
-Introduction
+1. Introduction
 
-Security is an important consideration in the design and operation of 1CLICK. The platform brings together digital tools and business management capabilities that handle user accounts, business information and application activities.
+Security is an important consideration in the design, development and operation of 1CLICK.
 
-This document outlines the security principles considered across the platform.
+The platform brings together digital tools and business management capabilities that handle user accounts, business information and application activities across different functional areas.
 
-It provides a high-level overview without disclosing private production configurations or sensitive implementation details.
+This document describes the high-level security principles and considerations relevant to the platform.
 
-Security Approach
+It is intended to communicate the security architecture without exposing private production configurations, credentials or sensitive implementation details.
 
-The security approach focuses on protecting platform resources, maintaining appropriate access and reducing the risk of unauthorised activity.
+2. Security Approach
 
-Key considerations include:
+The security approach focuses on protecting platform resources, maintaining appropriate access boundaries and reducing the risk of unauthorised activity.
+
+Key security considerations include:
 
 Account and identity protection.
 
@@ -20,19 +22,19 @@ Controlled access to platform resources.
 
 Protection of personal and business information.
 
-Secure handling of application data.
+Responsible handling of application data.
 
 Protection of external service integrations.
 
-Responsible administrative access.
+Appropriate administrative access.
 
-Ongoing attention to application security.
+Ongoing review of application security concerns.
 
-Account and Access Protection
+3. Account and Access Protection
 
 Access to platform functionality should be governed by appropriate account permissions and authentication requirements.
 
-The security architecture considers:
+The architecture considers:
 
 User account protection.
 
@@ -44,9 +46,11 @@ Appropriate access to user-owned resources.
 
 Prevention of unauthorised access to restricted information.
 
-Data Protection
+Access requirements should reflect the purpose and sensitivity of the relevant application functionality.
 
-1CLICK handles different categories of user and business information across its modules.
+4. Data Protection
+
+1CLICK handles different categories of user and business information across its functional modules.
 
 Data protection considerations include:
 
@@ -60,11 +64,13 @@ Avoiding unnecessary exposure of private records.
 
 Supporting responsible information management.
 
-Application Security
+Considering the sensitivity of information handled by individual modules.
 
-Application security is considered across the platform's functional areas.
+5. Application Security
 
-Relevant considerations include:
+Application security is an important consideration across the platform's functional areas.
+
+Relevant principles include:
 
 Validation of submitted information.
 
@@ -76,7 +82,9 @@ Prevention of unauthorised operations.
 
 Maintaining the integrity of application records.
 
-Administrative Security
+Considering the security implications of changes to existing functionality.
+
+6. Administrative Security
 
 Administrative functionality requires appropriate access restrictions because it may involve platform management and user-related information.
 
@@ -90,7 +98,9 @@ Protecting sensitive management information.
 
 Maintaining appropriate control over administrative operations.
 
-External Service Integrations
+Considering the sensitivity of information available through administrative functionality.
+
+7. External Service Integration Security
 
 The platform may interact with external services to support selected application capabilities.
 
@@ -106,11 +116,13 @@ Avoiding exposure of sensitive integration information.
 
 Maintaining appropriate boundaries between platform functionality and external providers.
 
-Operational Security
+Considering the security requirements of individual service providers.
+
+8. Operational Security
 
 Operational security supports the responsible management of the platform and its supporting environment.
 
-Considerations include:
+Relevant considerations include:
 
 Protecting production configuration information.
 
@@ -122,21 +134,35 @@ Protecting private application files and records.
 
 Reviewing relevant security concerns as the platform evolves.
 
-Privacy and Information Protection
+9. Privacy and Information Protection
 
 The platform's security approach recognises the importance of protecting personal, business and operational information.
 
 Sensitive information should only be accessible where authorised and necessary for the relevant application activity.
 
-Public documentation must not expose customer information, confidential business records or private production details.
+Public documentation must not expose customer information, confidential business records, production credentials or private operational details.
 
-Security and Future Development
+10. Security and Future Development
 
 Security considerations should remain part of ongoing platform development.
 
-New features, integrations and changes to existing functionality should be evaluated with attention to their potential impact on application security, data protection and access control.
+New features, external integrations and changes to existing functionality should be evaluated with attention to their potential impact on:
 
-Documentation Scope
+Application security.
+
+Data protection.
+
+Account access.
+
+Administrative responsibilities.
+
+External service dependencies.
+
+Existing platform functionality.
+
+This approach supports continued development while maintaining attention to the protection of platform resources and information.
+
+11. Documentation Scope
 
 This document provides a conceptual overview of the 1CLICK security architecture.
 
@@ -156,14 +182,16 @@ Customer records or personal information.
 
 Confidential operational procedures.
 
-Detailed production security information remains private.
+Detailed production security information remains separate from this public repository.
 
-Project Information
+12. Project Information
 
 Product: 1CLICK
 
 Official Website: https://1click.teprim.com/
 
 Documentation Repository: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
+
+Repository Purpose: Public technical documentation and architecture showcase.
 
 1CLICK — Bringing digital business tools and experiences together.
