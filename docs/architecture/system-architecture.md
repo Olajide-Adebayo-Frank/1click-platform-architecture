@@ -72,10 +72,11 @@ The platform may interact with external services to support selected operations,
 
 These services operate as external dependencies of the application. Their private credentials and operational configurations are outside the scope of this documentation.
 
-4. High-Level Architecture Diagram
+4. ## High-Level Architecture Diagram
 
 The following diagram illustrates the conceptual relationship between the platform's main components.
 
+```mermaid
 flowchart TD
     A[Users] --> B[1CLICK Web Interface]
     B --> C[Application Layer]
@@ -91,6 +92,7 @@ flowchart TD
     C --> K[External Services]
 
     J --> L[(MySQL)]
+```
 
 This diagram represents the platform at a conceptual level. It does not describe internal production implementation details or specific integration configurations.
 
