@@ -2,15 +2,15 @@
 
 1. Introduction
 
-1CLICK is organised around a collection of digital tools and business management modules. Each module addresses a specific user need while contributing to the overall functionality of the platform.
+1CLICK is organised around a collection of digital tools and business management modules. Each module addresses a specific user need while contributing to the wider functionality of the platform.
 
-This document describes the responsibilities, capabilities and relationships of the platform's main modules.
+This document describes the responsibilities, key capabilities and relationships of the platform's main functional modules.
 
 2. QR Code Management
 
-The QR Code Management module allows users to create and manage QR codes for different applications.
+The QR Code Management module enables users to create and manage QR codes for different applications.
 
-Its purpose is to connect physical materials and interactions with digital destinations.
+It connects physical materials and interactions with digital destinations, making online content and services accessible through QR code scanning.
 
 Key capabilities:
 
@@ -24,13 +24,13 @@ Access to QR code-related management features.
 
 Module relationships:
 
-QR codes can connect users to landing pages, digital business cards, event experiences and other supported digital destinations.
+QR codes can provide access to landing pages, digital business cards, event experiences and other supported digital destinations.
 
 3. Landing Page Management
 
-The Landing Page Management module allows users to create, customise, publish and manage digital landing pages.
+The Landing Page Management module enables users to create, customise, publish and manage digital landing pages.
 
-These pages provide a way to present information and digital content through shareable public URLs.
+These pages provide shareable public destinations for presenting business information, services, content and other digital resources.
 
 Key capabilities:
 
@@ -46,11 +46,11 @@ Management of existing landing pages.
 
 Module relationships:
 
-Landing pages can serve as destinations for QR codes and provide access to business information, services and other digital resources.
+Landing pages can serve as destinations for QR codes and provide visitors with access to business information, services and digital content.
 
 4. Digital Business Cards
 
-The Digital Business Card module provides users with shareable professional identity profiles.
+The Digital Business Cards module provides shareable digital professional identity profiles.
 
 It enables individuals and businesses to present relevant professional information through digital cards accessible using public links and QR codes.
 
@@ -68,13 +68,13 @@ QR-enabled access.
 
 Module relationships:
 
-Digital business cards complement the QR Code Management module by providing a convenient way to share professional identity information.
+Digital business cards complement QR Code Management by providing a convenient way to share professional identity and contact information.
 
 5. Free Online Tools
 
-The Free Online Tools module provides practical utilities for common digital tasks.
+The Free Online Tools module provides practical browser-based utilities for selected everyday digital tasks.
 
-It extends the platform beyond business identity and management features by making useful online tools accessible within the same environment.
+It extends the platform's capabilities beyond business identity and management features by making additional digital utilities accessible within the same application environment.
 
 Key capabilities:
 
@@ -82,17 +82,17 @@ Access to online utilities.
 
 Browser-based digital tools.
 
-Practical solutions for everyday digital tasks.
+Practical solutions for selected everyday digital tasks.
 
 Module relationships:
 
-The tools complement the wider platform by providing additional functionality to users without requiring a separate application.
+The tools complement the wider platform by providing additional functionality without requiring users to access a separate application.
 
 6. Event Management
 
-The Event Management module provides tools for organising and managing events.
+The Event Management module provides capabilities for organising and managing events.
 
-It supports event-related activities from event creation to attendee registration and access management.
+It supports event-related activities, including event creation, registration, ticket management and attendee access.
 
 Key capabilities:
 
@@ -112,13 +112,13 @@ Event programme management.
 
 Module relationships:
 
-The module uses digital access and QR-based interactions to support event participation and attendee management.
+The module uses digital tickets and QR-based interactions to support event participation, ticket verification and attendee management.
 
 7. Booking Management
 
 The Booking Management module provides appointment scheduling and administration capabilities for businesses and service providers.
 
-It is designed to support the management of service availability and customer appointments.
+It supports the management of service availability, customer reservations and appointment-related activities.
 
 Key capabilities:
 
@@ -134,13 +134,13 @@ Customer booking interactions.
 
 Module relationships:
 
-The module supports service providers who need to manage appointments and organise customer bookings through the platform.
+The module supports service providers who need to organise appointment availability and manage customer bookings through the platform.
 
 8. Shared Platform Capabilities
 
-The individual modules operate within the broader 1CLICK application and make use of shared platform capabilities where appropriate.
+The individual modules operate within the wider 1CLICK application and can make use of shared platform capabilities where appropriate.
 
-These include:
+These capabilities include:
 
 User account management.
 
@@ -156,9 +156,9 @@ Notifications and communication.
 
 External service integrations.
 
-Shared capabilities help maintain consistency across the platform.
+Shared capabilities provide common support across relevant modules and help maintain consistency in the overall application experience.
 
-9. Module Integration
+9. Module Integration and Relationships
 
 The platform's modules complement one another through connected digital experiences.
 
@@ -174,13 +174,15 @@ Landing pages presenting business and service information.
 
 Booking functionality supporting appointment-based businesses.
 
-These relationships allow users to combine different 1CLICK capabilities according to their needs.
+These relationships allow users to combine different 1CLICK capabilities according to their individual or business requirements.
 
 10. Future Development
 
-The modular organisation provides room for continued development and the introduction of additional digital capabilities.
+The modular organisation of 1CLICK provides a foundation for continued platform development.
 
-Future improvements can focus on individual modules while maintaining consistency with the wider platform.
+Individual modules can be improved according to their functional responsibilities, while shared capabilities can evolve to support the wider application.
+
+This approach provides room for additional features and digital services without losing the platform's overall organisational structure.
 
 11. Project Information
 
@@ -189,5 +191,7 @@ Product: 1CLICK
 Official Website: https://1click.teprim.com/
 
 Documentation Repository: https://github.com/Olajide-Adebayo-Frank/1click-platform-architecture
+
+Repository Purpose: Public technical documentation and architecture showcase.
 
 1CLICK — Bringing digital business tools and experiences together.
