@@ -2,87 +2,107 @@
 
 1. Overview
 
-1CLICK is an integrated digital platform that brings together multiple business and productivity solutions under one application.
+1CLICK is an integrated digital platform that brings together digital presence, QR-powered experiences, business engagement, event management and online booking capabilities within one application.
 
-Its architecture is organised around individual functional modules that address different user needs while contributing to a consistent platform experience.
+The platform is organised into functional modules supported by shared application capabilities and a common data foundation.
 
-The system supports digital presence management, QR-powered interactions, professional identity, online utilities, event operations and appointment scheduling.
+Its architecture is designed to accommodate different user needs while maintaining a consistent platform experience.
 
 2. Architectural Approach
 
 1CLICK follows a modular application architecture.
 
-The platform separates its major functional areas into distinct modules while maintaining shared application capabilities where required.
+Its major functional areas are organised into distinct modules, with shared application responsibilities supporting common operations across the platform.
 
-This approach supports:
-
-Easier maintenance and development.
+This approach provides a foundation for:
 
 Separation of functional responsibilities.
 
+Easier maintenance and development.
+
+Reuse of shared application capabilities.
+
 Consistent application behaviour.
 
-Reuse of common capabilities.
+Controlled introduction of new features.
 
-Controlled expansion of platform features.
-
-Independent improvement of individual modules.
+Continued platform expansion.
 
 3. Main Architectural Components
 
 3.1 User Interface
 
-The user interface provides access to the platform's features through its web application.
+The user interface provides access to the platform through its web application.
 
-It covers account interactions, dashboards, management interfaces, public-facing pages and individual service experiences.
+It includes account interactions, dashboards, management interfaces, public-facing pages and individual service experiences.
 
 3.2 Application Layer
 
-The application layer coordinates the platform's business operations.
+The application layer coordinates application operations and processes requests from the user interface.
 
-It is responsible for processing user requests, applying application rules, validating operations and coordinating interactions between the platform's functional areas.
+Its responsibilities include request processing, application validation, business operations and coordination between functional areas.
 
 3.3 Functional Modules
 
-The application is organised around the following major capabilities:
+The platform is organised around six major functional areas:
 
-QR Code Management
+QR Code Management: QR code creation and management.
 
-Landing Page Management
+Landing Page Management: Creation and management of digital landing pages.
 
-Digital Business Cards
+Digital Business Cards: Digital professional identity and contact sharing.
 
-Free Online Tools
+Free Online Tools: Browser-based digital utilities.
 
-Event Management
+Event Management: Event organisation, registration, ticketing and attendee access.
 
-Booking Management
+Booking Management: Appointment scheduling and service reservations.
 
 Each module addresses a defined area of platform functionality.
 
 3.4 Data Layer
 
-The data layer supports the storage and retrieval of information required by the platform.
+The data layer supports the storage and retrieval of information required by the application.
 
-It provides the foundation for managing application records, user-related information and module-specific data.
+It provides a common foundation for application records, user-related information and module-specific data.
 
 3.5 External Services
 
 The platform may interact with external services to support selected operations, including payment processing, communication and other third-party capabilities.
 
-External integrations are treated as separate service dependencies.
+These services operate as external dependencies of the application. Their private credentials and operational configurations are outside the scope of this documentation.
 
-Sensitive integration credentials and operational configurations are not included in this documentation.
+4. High-Level Architecture Diagram
 
-4. Functional Module Relationships
+The following diagram illustrates the conceptual relationship between the platform's main components.
 
-The platform's modules work together through shared application capabilities.
+flowchart TD
+    A[Users] --> B[1CLICK Web Interface]
+    B --> C[Application Layer]
 
-For example:
+    C --> D[QR Code Management]
+    C --> E[Landing Page Management]
+    C --> F[Digital Business Cards]
+    C --> G[Free Online Tools]
+    C --> H[Event Management]
+    C --> I[Booking Management]
+
+    C --> J[Data Layer]
+    C --> K[External Services]
+
+    J --> L[(MySQL)]
+
+This diagram represents the platform at a conceptual level. It does not describe internal production implementation details or specific integration configurations.
+
+5. Functional Module Relationships
+
+The platform's modules contribute to a connected digital experience through their individual capabilities and shared application environment.
+
+Examples of these relationships include:
 
 QR codes can provide access to digital landing pages and business cards.
 
-Landing pages provide destinations for presenting business information and digital content.
+Landing pages provide destinations for presenting business information, services and digital content.
 
 Digital business cards support professional identity and contact sharing.
 
@@ -92,19 +112,19 @@ Booking management supports appointment scheduling and service interactions.
 
 Free online tools provide additional digital utilities.
 
-These relationships allow different platform features to contribute to a connected user experience.
+These relationships allow different capabilities to work together within the wider platform.
 
-5. Application and Data Management
+6. Technology and Data Management
 
-The platform uses PHP and MySQL as part of its application technology foundation.
+PHP and MySQL form part of the platform's application technology foundation.
 
-Application functionality and data management are organised to support the different responsibilities of the platform's modules.
+Application functionality and data management are organised around the responsibilities of the platform's different functional areas.
 
-The architecture documentation focuses on the responsibilities and relationships between these components rather than exposing production implementation details.
+This documentation describes the technology foundation and architectural relationships without exposing production source code, private database structures or operational configurations.
 
-6. Security Considerations
+7. Security Considerations
 
-Security is an important consideration throughout the platform.
+Security is an important consideration across the platform.
 
 The architecture recognises the importance of:
 
@@ -124,23 +144,21 @@ Separation of public information from confidential operational data.
 
 Production security configurations, credentials, private implementation details and customer information are deliberately excluded from this repository.
 
-7. Maintainability and Extensibility
+8. Maintainability and Extensibility
 
-The modular organisation of 1CLICK provides a foundation for continued development.
+The modular organisation of 1CLICK provides a foundation for ongoing maintenance and development.
 
-New capabilities can be considered and introduced without treating the entire platform as a single undivided feature.
+Individual functional areas can be considered and improved according to their responsibilities, while shared application capabilities can be improved centrally where appropriate.
 
-Shared application responsibilities can also be improved centrally where appropriate.
+This architectural approach supports continued feature development and future platform expansion.
 
-The architecture is intended to support ongoing maintenance, feature development and future platform expansion.
+9. Documentation Scope
 
-8. Documentation Scope
-
-This document describes the platform at a high architectural level.
+This document provides a high-level description of the 1CLICK system architecture.
 
 It does not disclose:
 
-Production source code.
+Production application source code.
 
 Internal server configurations.
 
@@ -156,9 +174,9 @@ Confidential business logic.
 
 Private deployment procedures.
 
-Further technical documentation will describe the platform's functional areas, data concepts, application workflows and engineering considerations at an appropriate level of detail.
+Other documents in this repository provide additional information about platform capabilities, functional modules, data concepts, application workflows, integrations and engineering considerations.
 
-9. Project Information
+10. Project Information
 
 Product: 1CLICK
 
